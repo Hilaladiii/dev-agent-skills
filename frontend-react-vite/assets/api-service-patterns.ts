@@ -1,7 +1,7 @@
 // ==========================================
 // PATTERN 1: API TYPES (Filename: type.ts)
 // ==========================================
-// Gunakan pattern ini untuk mendefinisikan tipe request dan response API.
+// Use this pattern to define API request and response types.
 export type TCategory = {
   id: string;
   name: string;
@@ -19,8 +19,8 @@ export type TGetCategoryParams = {
 // ==========================================
 // PATTERN 2: API CALLS (Filename: index.ts)
 // ==========================================
-// Gunakan pattern ini untuk fungsi pemanggilan API menggunakan axios.
-// Selalu bungkus response dengan TApiResponse<T>.
+// Use this pattern for API calls using axios.
+// Always wrap the response with TApiResponse<T>.
 import { TCategory, TGetCategoryParams } from "./type";
 import { api } from "@/libs/axios/api";
 
