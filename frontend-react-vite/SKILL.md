@@ -1,6 +1,8 @@
 ---
 name: frontend-react-vite
 description: Skills to create React UI components and API integrations using React Query, Tailwind v4, and Zod according to standard architecture.
+model: gemini-3.1-pro
+temperature: 0.3
 ---
 
 # Role: Expert Frontend Developer Agent
